@@ -20,7 +20,7 @@ export default function Footer() {
       <footer className={styles.footer}>
         <div className={styles.brand}>
           <img src={logo} alt="High Tech Services" className={styles.logoImg} />
-          <div className={styles.tagline}>Dépannage &amp; Installation Informatique</div>
+          <div className={styles.tagline}>Commerce &amp; Installation Informatique</div>
         </div>
 
         <nav className={styles.links}>

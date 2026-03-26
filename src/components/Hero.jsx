@@ -4,7 +4,7 @@ import heroBg from '../assets/images/p03.jpeg'  // Hikvision monitor multi-cam
 const WA_URL = `https://wa.me/237655550423?text=Bonjour%20High%20Tech%20Services%2C%20je%20voudrais%20un%20devis%20pour...`
 
 const stats = [
-  { num: '500+', label: 'Clients servis' },
+  { num: '2000+', label: 'Clients servis' },
   { num: '2020', label: 'Fondée en' },
   { num: '24/7', label: 'Support'       },
   { num: '98%',  label: 'Satisfaction'  },

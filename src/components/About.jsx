@@ -49,7 +49,7 @@ export default function About() {
             </p>
             <p className="section-sub" style={{marginTop:'1rem'}}>
               Nous ne vendons pas juste du matériel.
-              <em style={{color:'var(--blue)'}}> Nous livrons la tranquillité d\'esprit.</em> Devis
+              <em style={{color:'var(--blue)'}}> Nous livrons la tranquillité d'esprit.</em> Devis
               gratuit, intervention rapide, suivi personnalisé — parce que votre satisfaction
               est notre meilleure publicité.
             </p>

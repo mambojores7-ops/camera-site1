@@ -2,9 +2,9 @@ import { useState, useEffect, useRef } from 'react'
 import styles from './Contact.module.css'
 
 const PHONE1  = '+237 655 550 423'
-const PHONE2  = '+237 620 219 165'
+const PHONE2  = '+237 695 875 690'
 const EMAIL   = 'hightechservices2@gmail.com'
-const ADDRESS = 'Yaoundé, Ngousso, Cameroun'
+const ADDRESS = 'Yaoundé, Cameroun'
 const WA_NUM  = '237655550423'
 
 const SERVICE_OPTIONS = [
